@@ -39,10 +39,21 @@ To install the requirements for the AI subsystem please copy the following comma
 ### Install Stockfish
 
 `sudo apt install stockfish`
+
 `pip install stockfish`
 
 
 ## Configurable Parameters
+The Ai subsystem is making the **Skill Level** adjustable. The skill level can be adjusted via the GUI before the match begins and will impact the results calculated on a scale from 1-20 with the higher number relating to a more advanced move generated.
 
+## Troubleshooting
+Below are some issues that could occur and their solutions.
+
+| Problem  | Fix |
+| ------------- | ------------- |
+| Ai returns no move  | Check **FEN** string format  |
+| Move returned is invalid  | Validate inputted FEN matches actual board  |
+| No response from Ai  | Confirm Stockfish is installed  |
+| Ai not receiving FEN  | Check vision system is sending it a valid FEN string  |
 
 
