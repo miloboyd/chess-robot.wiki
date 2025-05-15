@@ -8,6 +8,7 @@ This subsystem integrates with:
 * Robot arm control - for executing the chosen move
 * GUI - for adjusting the AI difficulty
 ## Inputs & Outputs
+
 | Type  | Source | Description |
 | ------------- | ------------- |
 | Input  | Vision Subsystem  | FEN string representing current boards   |
