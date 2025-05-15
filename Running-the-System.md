@@ -33,3 +33,9 @@ If not using robot yet the code will wait for a response from the robot indicati
 working then send this command to a terminal window and the code will progress.
 
 `ros2 topic pub --once /move_complete std_msgs/Bool '{data: true}'`
+
+<br/>
+
+You will then need to manually enter the new piece position as entered by the ai in the CLI as camera is disabled.
+
+The program will then loop until game finished.
