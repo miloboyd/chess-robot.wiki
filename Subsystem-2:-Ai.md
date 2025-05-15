@@ -33,8 +33,6 @@ This subsystem integrates with:
 * * RGBD Camera
 * * Custom chessboard
 
-<br/>
-
 ### Software
 
 | Name  | Version |
@@ -47,9 +45,6 @@ This subsystem integrates with:
 
 ## 👾 Installation 👾 
 To install the requirements for the AI subsystem please copy the following commands
-
-<br/>
-
 ### Install Stockfish
 
 `sudo apt install stockfish`
