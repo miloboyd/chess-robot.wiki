@@ -1,4 +1,4 @@
-# AI Subsystem - 🐠 : Stockfish Integration 🐠 :
+# AI Subsystem - 🐠 Stockfish Integration 🐠
 
 ## 💡 Overview 💡 
 **The** Ai subsystem interprets the current chessboard state using FEN strings and returns an optimal move using the Stockfish chess library. It serves as the core decision making unit of the robotic chess system.
