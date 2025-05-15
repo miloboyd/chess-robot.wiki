@@ -9,8 +9,10 @@ This subsystem integrates with:
 *** GUI - for adjusting** the AI difficulty
 ## Inputs & Outputs
 
+
+
 | Type  | Source | Description |
-| ------------- | ------------- |
+| ------------- | ------------- |  ------------- |
 | Input  | Vision Subsystem  | FEN string representing current boards   |
 | Process  | Stockfish  | Evaluate best move from input  |
 | Output  | Robot Arm  | Move in algebraic notation (eg e2e4)  |
@@ -21,11 +23,5 @@ This subsystem integrates with:
 ### Install Stockfish
 ## Configurable Parameters
 
-
-
-| Left-aligned | Center-aligned | Right-aligned |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
 
 
