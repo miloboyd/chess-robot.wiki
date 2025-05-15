@@ -38,10 +38,9 @@ To install the requirements for the AI subsystem please copy the following comma
 
 ### Install Stockfish
 
-'''
-sudo apt install stockfish
-pip install stockfish
-'''
+`sudo apt install stockfish`
+`pip install stockfish`
+
 
 ## Configurable Parameters
 
