@@ -34,12 +34,15 @@ This subsystem integrates with:
 
 ## Installation
 To install the requirements for the AI subsystem please copy the following commands
+
+
+### Install Stockfish
+
 '''
 sudo apt install stockfish
 pip install stockfish
 '''
 
-### Install Stockfish
 ## Configurable Parameters
 
 
