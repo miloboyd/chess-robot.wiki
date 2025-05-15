@@ -48,7 +48,7 @@ To install and run the system, follow these sections:
 
 - 🖥️ [Installation Guide](./Installation)
 - ▶️ [Running the System](./Running-the-System)
-- 🧠 [AI Subsystem](./AI-Subsystem)
+- 🧠 [AI Subsystem](./Subsystem-2:-Ai)
 - 👁️ Vision Subsystem *(coming soon)*
 - 🤖 Robot Arm Subsystem *(coming soon)*
 - 🛑 Safety Subsystem *(coming soon)*
