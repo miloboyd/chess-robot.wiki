@@ -4,7 +4,7 @@ Welcome to the technical documentation for **Shallow Orange**, our autonomous ch
 
 This Wiki serves as a complete guide for setup, usage, and debugging of the project. It includes hardware installation, software configuration, subsystem documentation, and troubleshooting.
 
-> 🔧 This project is a work-in-progress and part of an ongoing sprint-based development cycle. This documentation reflects the **Sprint 4: Internal Trial Run** milestone.
+> 🔧 This project is a work-in-progress and part of an ongoing sprint-based development cycle. This documentation reflects the **Sprint 4: Internal Trial Run** and **Technical Documentation**.
 
 ---
 
