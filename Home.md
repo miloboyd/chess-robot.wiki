@@ -47,8 +47,8 @@ The system is designed to be modular, allowing each subsystem to operate indepen
 
 To install and run the system, follow these sections:
 
-- 🖥️ [Installation Guide](./Installation)
-- ▶️ [Running the System](./Running-the-System)
+- 🖥️ Installation Guide
+- ▶️ Running the System
 - 👁️ [Vision Subsystem](./Subsystem-1:-Vision)
 - 🧠 [AI Subsystem](./Subsystem-2:-Ai)
 - 🛑 [Safety Subsystem](./Subsystem-3:-Safety)
