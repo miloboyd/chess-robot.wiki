@@ -37,7 +37,7 @@ This subsystem integrates with:
 | ROS2  | Humble  |
 | Stockfish Python  | pypi.org/project/stockfish  |
 
-## Installation
+## 👾 Installation 👾 
 To install the requirements for the AI subsystem please copy the following commands
 
 
@@ -48,10 +48,10 @@ To install the requirements for the AI subsystem please copy the following comma
 `pip install stockfish`
 
 
-## Configurable Parameters
+## 📋 Configurable Parameters 📋 
 The Ai subsystem is making the **Skill Level** adjustable. The skill level can be adjusted via the GUI before the match begins and will impact the results calculated on a scale from 1-20 with the higher number relating to a more advanced move generated.
 
-## Troubleshooting
+## 💣 Troubleshooting 💣 
 Below are some issues that could occur and their solutions.
 
 | Problem  | Fix |
