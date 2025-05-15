@@ -71,6 +71,3 @@ It provides:
 
 ---
 
-## 📅 Development Milestone: Sprint 4
-
-> The current version reflects the state of the system during the **Sprint 4: Internal Trial Run**. Full integration is in progress, with each subsystem being independently testable.
