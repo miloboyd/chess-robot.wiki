@@ -18,6 +18,7 @@ How to run the GAME!!
 <br/>
 
 Firstly enter the below snippet into a terminal:
+
 `ros2 run rs2 chess_core.py`
 
 <br/>
@@ -28,5 +29,7 @@ must manually enter the piece positions using a gui. click the squares to toggle
 
 <br/>
 
-Then when needed this:
+If not using robot yet the code will wait for a response from the robot indicating that it has completed its move, if you don't have the robot
+working then send this command to a terminal window and the code will progress.
+
 `ros2 topic pub --once /move_complete std_msgs/Bool '{data: true}'`
