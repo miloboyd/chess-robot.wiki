@@ -49,6 +49,7 @@ To install and run the system, follow these sections:
 
 - 🖥️ Installation Guide
 - ▶️ Running the System
+- 🏗️ [Physical Setup](./Physical-Setup)
 - 👁️ [Vision Subsystem](./Subsystem-1:-Vision)
 - 🧠 [AI Subsystem](./Subsystem-2:-Ai)
 - 🛑 [Safety Subsystem](./Subsystem-3:-Safety)
