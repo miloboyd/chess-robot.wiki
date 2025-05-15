@@ -14,9 +14,19 @@ Each subsystem must be launched in order to enable full integration between **Vi
 ## 🧠 Current Testing 🧠
 
 How to run the GAME!!
+
 <br/>
+
 Firstly enter the below snippet into a terminal:
 `ros2 run rs2 chess_core.py`
+
+<br/>
+
+this will launch the game, initialise the board and start the game with the player being white.
+it is currently configured in sim mode which doesn't use camera inputs for piece detection, insead the user
+must manually enter the piece positions using a gui. click the squares to toggle between white, black and empty.
+
+<br/>
 
 Then when needed this:
 `ros2 topic pub --once /move_complete std_msgs/Bool '{data: true}'`
