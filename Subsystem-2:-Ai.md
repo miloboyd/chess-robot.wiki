@@ -26,13 +26,19 @@ This subsystem integrates with:
 
 ### Software
 
-Header 1  Header 2  Header 3
---------  --------  --------
-Data 1    Data 2    Data 3
-Data 4    Data 5    Data 6
-Data 7    Data 8    Data 9
+| Name  | Version |
+| ------------- | ------------- |
+| Python  | 3.13+  |
+| ROS2  | Humble  |
+| Stockfish Python  | pypi.org/project/stockfish  |
 
 ## Installation
+To install the requirements for the AI subsystem please copy the following commands
+'''
+sudo apt install stockfish
+pip install stockfish
+'''
+
 ### Install Stockfish
 ## Configurable Parameters
 
