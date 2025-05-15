@@ -25,7 +25,7 @@ This subsystem integrates with:
 
 <br/>
 
-## Dependencies
+## 🚀 Dependencies 🚀 
 
 ### Hardware
 * No hardware specifically related to AI subsystem, however it interacts with:
