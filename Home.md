@@ -4,7 +4,7 @@ Welcome to the technical documentation for **Shallow Orange**, our autonomous ch
 
 This Wiki serves as a complete guide for setup, usage, and debugging of the project. It includes hardware installation, software configuration, subsystem documentation, and troubleshooting.
 
-> 🔧 This project is a work-in-progress and part of an ongoing sprint-based development cycle. This documentation reflects the **Sprint 4: Internal Trial Run** and **Technical Documentation**.
+
 
 ---
 
@@ -55,20 +55,6 @@ To install and run the system, follow these sections:
 - 🛑 [Safety Subsystem](./Subsystem-3:-Safety)
 - 🤖 [Robot Arm Subsystem](./Subsystem-4:-Robot-Arm-Control)
 
-
----
-
-## 🔍 Purpose of this Wiki
-
-This Wiki is intended for:
-- **Clients** reviewing or testing the system  
-- **Developers** continuing the project  
-- **Tutors/Coaches** evaluating subsystem progress during internal trial and final handover  
-
-It provides:
-- Clear installation and launch instructions  
-- Subsystem-specific configurations and test instructions  
-- Screenshots, expected behaviour, and troubleshooting help  
 
 ---
 
