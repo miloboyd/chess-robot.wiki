@@ -24,10 +24,11 @@ The system is designed to be modular, allowing each subsystem to operate indepen
 
 | Subsystem | Description | Lead(s) |
 |-----------|-------------|---------|
+| 👁️ [Vision System](./Subsystem-1:-Vision) | Detects chessboard layout and piece positions, outputs a FEN string. | Sean Ealey |
 | 🧠 [AI Integration](./AI-Subsystem) | Uses Stockfish to compute best chess moves based on current board state (FEN input). | Finn Witney |
-| 👁️ Vision System | Detects chessboard layout and piece positions, outputs a FEN string. | Sean Ealey |
-| 🤖 Robot Arm Manipulation | Uses UR3e and RG2 Gripper to pick and place pieces based on move commands. | Milo Boyd |
-| 🛑 Safety System | Dead man switch, E-stop, and turn toggling to ensure safe and turn-based gameplay. | Liam Calder |
+| 🛑 [Safety System](./Subsystem-3:-Safety) | Dead man switch, E-stop, and turn toggling to ensure safe and turn-based gameplay. | Liam Calder |
+| 🤖 [Robot Arm Manipulation](./Subsystem-4:-Robot-Arm-Control) | Uses UR3e and RG2 Gripper to pick and place pieces based on move commands. | Milo Boyd |
+
 
 ---
 
@@ -48,10 +49,11 @@ To install and run the system, follow these sections:
 
 - 🖥️ [Installation Guide](./Installation)
 - ▶️ [Running the System](./Running-the-System)
+- 👁️ [Vision Subsystem](./Subsystem-1:-Vision)
 - 🧠 [AI Subsystem](./Subsystem-2:-Ai)
-- 👁️ Vision Subsystem *(coming soon)*
-- 🤖 Robot Arm Subsystem *(coming soon)*
-- 🛑 Safety Subsystem *(coming soon)*
+- 🛑 [Safety Subsystem](./Subsystem-3:-Safety)
+- 🤖 [Robot Arm Subsystem](./Subsystem-4:-Robot-Arm-Control)
+
 
 ---
 
