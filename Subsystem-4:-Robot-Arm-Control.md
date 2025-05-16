@@ -69,17 +69,17 @@ source install/setup.bash
 ## 💣 Troubleshooting 💣 
 Below are some common issues that arise and their solutions.
 
-### Robot Not Connecting
+**Robot Not Connecting**
 - Verify the robot IP address
 - Check if the robot is powered on and in Remote Control mode
 - Ping the robot: `ping 192.168.0.250` (example IP address)
 
-### Move Group Not Planning
+**Move Group Not Planning**
 - Check if the robot is in an error state
 - Verify joint states are being published: `ros2 topic echo /joint_states`
 - Check for collisions in the planning scene
 
-### MoveIt not working 
+**MoveIt not working**
 - Check that you have properly built the workspace and sourced after changes
 
 ```bash
