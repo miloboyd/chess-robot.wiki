@@ -14,6 +14,7 @@ The following physical components are used to assemble the play area and enable 
 - 16x **custom black chess pieces**  
 - 1x **tripod-mounted RGBD camera** (Intel RealSense)  
 - 1x **UR3e robot arm** with **RG2 gripper**
+- 1x **Linux Computer**
 
 <br/>
 
