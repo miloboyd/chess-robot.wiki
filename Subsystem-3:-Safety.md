@@ -23,6 +23,14 @@ This subsystem integrates with:
 | Process  | ROS2 Topic Publishers | certain topics are published to corresponding with the related button press |
 | Output  | Robot Arm  | The arm pauses movement while DMS is released, terminates current and planned movement when E-Stop is pressed, and prevents movement of the robot arm while the turn is set to the Human's |
 
+### Topics and Services
+
+* E-Stop - `ur3/estop`
+* Dead Man's Switch - `ur3/dms`
+* Turn Indicator - `ur3/turn`
+* Difficulty Slider - `ur3/diff`
+* Start Service - `ur3/start_signal`
+
 <br/>
 
 ## 🚀 Dependencies 🚀 
