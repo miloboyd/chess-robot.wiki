@@ -40,6 +40,8 @@ You will then need to manually enter the new piece position as entered by the ai
 
 The program will then loop until game finished.
 
+<br/>
+
 ## 🤖 Current Testing 🤖
 
 If you wish to test the current code for robot arm manipulation, see the following instructions:
