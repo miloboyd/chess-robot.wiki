@@ -23,15 +23,16 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 
 1. **Place the alignment board** on the UR3e bench surface.  
     Corners must align with the bench edges to maintain coordinate origin consistency.  
-![Workbench](https://github.com/user-attachments/assets/e466f82f-9960-4c4a-9cb7-ef7e1ac70942)
-![mdf](https://github.com/user-attachments/assets/53e86532-78ce-461e-8424-c4b95b7c193a)
+<img src="https://github.com/user-attachments/assets/e466f82f-9960-4c4a-9cb7-ef7e1ac70942" width="500" height="500">
+<img src="https://github.com/user-attachments/assets/53e86532-78ce-461e-8424-c4b95b7c193a" width="500" height="500">
+
 
 2. Ensure all quadrant locating holes are cleared of any objects.   
-![quad](https://github.com/user-attachments/assets/094e3818-9360-4a38-b8c2-0fa4ee583d4a)
+<img src="https://github.com/user-attachments/assets/094e3818-9360-4a38-b8c2-0fa4ee583d4a" width="500" height="500">
 
 3. **Insert all 4 quadrants** into the alignment board.  
     Use the **markings on the back** to ensure correct quadrant order and orientation.  
-![numbers](https://github.com/user-attachments/assets/ac31a5c5-a192-4736-a5db-26ae87770689)
+<img src="https://github.com/user-attachments/assets/ac31a5c5-a192-4736-a5db-26ae87770689" width="500" height="500">
 
 <img src="https://github.com/user-attachments/assets/86adbba4-a2e0-4bf0-8d6b-df4d7a5105c0" width="500" height="500">
 
