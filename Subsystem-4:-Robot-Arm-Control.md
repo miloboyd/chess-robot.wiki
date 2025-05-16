@@ -1,4 +1,4 @@
-# 🤖 Robotic Chess System – Shallow Orange
+# 🤖 Robot Manipulation Subsystem – Robot Arm Control
 
 <br/><br/>
 
