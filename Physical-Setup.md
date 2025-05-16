@@ -8,12 +8,12 @@
 
 The following physical components are used to assemble the play area and enable consistent chesspiece detection and movement:
 
-- 🟫 4x 3D printed **chessboard quadrants** (total area: 30 cm × 30 cm)  
-- 🧱 1x **alignment board** (frame for quadrant placement)  
-- ♟️ 16x **custom white chess pieces**  
-- ♟️ 16x **custom black chess pieces**  
-- 📷 1x **tripod-mounted RGBD camera** (Intel RealSense)  
-- 🤖 1x **UR3e robot arm** with **RG2 gripper**
+- 4x 3D printed **chessboard quadrants** (total area: 30 cm × 30 cm)  
+- 1x **alignment board** (frame for quadrant placement)  
+- 16x **custom white chess pieces**  
+- 16x **custom black chess pieces**  
+- 1x **tripod-mounted RGBD camera** (Intel RealSense)  
+- 1x **UR3e robot arm** with **RG2 gripper**
 
 <br/>
 
@@ -40,9 +40,9 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 1. Mount the **RealSense camera** on a tripod.  
 2. Position the camera to face **from behind the white player’s side**, slightly off-centre to align with the lens placement.  
 3. Ensure it is:
-   - 🔁 **Centered over the full 30 cm × 30 cm chessboard**
-   - 📏 At a height of **40–50 cm**
-   - 📐 As perpendicular as possible for minimal distortion  
+   - **Centered over the full 30 cm × 30 cm chessboard**
+   - At a height of **40–50 cm**
+   - As perpendicular as possible for minimal distortion  
 
 
 <br/>
@@ -52,9 +52,9 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 
 Use this list to verify correct setup before each run:
 
-- [ ] 🟫 Alignment board placed and quadrants locked in correct order  
-- [ ] ♟️ Chess pieces arranged correctly (queens on correct colour)  
-- [ ] 📷 Camera mounted, centered, and level  
-- [ ] 🗺️ Entire board visible in camera feed with minimal perspective distortion  
-- [ ] 🤖 UR3e can reach all squares with clearance  
+- [ ] Alignment board placed and quadrants locked in correct order  
+- [ ] Chess pieces arranged correctly (queens on correct colour)  
+- [ ] Camera mounted, centered, and level  
+- [ ] Entire board visible in camera feed with minimal perspective distortion  
+- [ ] UR3e can reach all squares with clearance  
 
