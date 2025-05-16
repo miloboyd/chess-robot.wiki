@@ -1,15 +1,17 @@
-# Safety Subsection
+# Safety Subsection - Maintaining control over the robot via GUI
 
 <br/><br/>
 
 
 ## 💡 Overview 💡 
-**The** Safety subsystem 
+**The** Safety subsystem incorporates a GUI and ROS2 topics to ensure that the human operator maintains control over the movement of the robot at all times. 3 different safety systems operate at once within the GUI:
+* A software E-Stop,
+* A Keyboard operated Dead Man's Switch, and
+* A human-robot turn switch.
 
 This subsystem integrates with:
-* **Vision system** - 
-* **Robot arm control** - 
-* **GUI** - 
+* **AI chessbot** - the GUI sends the operators chosen bot difficulty to the stockfish bot to initialise the game at the chosen difficulty.
+* **Robot arm control** - Using ROS2 topics, the GUI can command the robot arm controller to pause or cancel movement at any moment during movement execution.
 
 <br/>
 
@@ -17,19 +19,17 @@ This subsystem integrates with:
 
 | Type  | Source | Description |
 | ------------- | ------------- |  ------------- |
-| Input  | Vision Subsystem  | FEN string representing current boards   |
-| Process  | Stockfish  | Evaluate best move from input  |
-| Output  | Robot Arm  | Move in algebraic notation (eg e2e4 : the notation will also have either a 1 or a 0 at the end to identify it a piece needs to be removed from the board or not before the move is completed. So an example would be e2e40)  |
+| Input  | Human Interaction | The human clicks buttons on the GUI |
+| Process  | ROS2 Topic Publishers | certain topics are published to corresponding with the related button press |
+| Output  | Robot Arm  | The arm pauses movement while DMS is released, terminates current and planned movement when E-Stop is pressed, and prevents movement of the robot arm while the turn is set to the Human's |
 
 <br/>
 
 ## 🚀 Dependencies 🚀 
 
 ### Hardware
-* No hardware specifically related to AI subsystem, however it interacts with:
+* Computer running on Linux
 * * UR3e + RG2 Gripper
-* * RGBD Camera
-* * Custom chessboard
 
 ### Software
 
@@ -37,32 +37,18 @@ This subsystem integrates with:
 | ------------- | ------------- |
 | Python  | 3.13+  |
 | ROS2  | Humble  |
-| Stockfish Python  | pypi.org/project/stockfish  |
+
+### C++ Libraries
+| Name |
+| rclcpp |
+| std_msgs |
+| std_srvs |
+| Qt5 |
+
+
+## 📋 GUI Layout and Button Guide 📋 
+![image](https://github.com/user-attachments/assets/9bc030d5-8210-4c61-9795-6746c24e7dbd)
+
 
 <br/>
-
-## 👾 Installation 👾 
-To install the requirements for the AI subsystem please copy the following commands
-### Install Stockfish
-
-`sudo apt install stockfish`
-
-`pip install stockfish`
-
-<br/>
-
-## 📋 Configurable Parameters 📋 
-The Ai subsystem is making the **Skill Level** adjustable. The skill level can be adjusted via the GUI before the match begins and will impact the results calculated on a scale from 1-20 with the higher number relating to a more advanced move generated.
-
-<br/>
-
-## 💣 Troubleshooting 💣 
-Below are some issues that could occur and their solutions.
-
-| Problem  | Fix |
-| ------------- | ------------- |
-| Ai returns no move  | Check **FEN** string format  |
-| Move returned is invalid  | Validate inputted FEN matches actual board  |
-| No response from Ai  | Confirm Stockfish is installed  |
-| Ai not receiving FEN  | Check vision system is sending it a valid FEN string  |
 
