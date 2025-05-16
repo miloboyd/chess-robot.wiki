@@ -32,6 +32,8 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 3. **Insert all 4 quadrants** into the alignment board.  
     Use the **markings on the back** to ensure correct quadrant order and orientation.  
 ![empty_board](https://github.com/user-attachments/assets/86adbba4-a2e0-4bf0-8d6b-df4d7a5105c0)
+<img src="https://github.com/user-attachments/assets/86adbba4-a2e0-4bf0-8d6b-df4d7a5105c0" width="400" height="300">
+
 
 4. **Place white pieces** on their starting squares.  
     Ensure the **white queen is placed on a white square**. 
