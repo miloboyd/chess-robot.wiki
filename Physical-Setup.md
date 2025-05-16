@@ -24,18 +24,23 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 1. **Place the alignment board** on the UR3e bench surface.  
     Corners must align with the bench edges to maintain coordinate origin consistency.  
 ![Workbench](https://github.com/user-attachments/assets/e466f82f-9960-4c4a-9cb7-ef7e1ac70942)
+![mdf](https://github.com/user-attachments/assets/53e86532-78ce-461e-8424-c4b95b7c193a)
 
+2. Ensure all quadrant locating holes are cleared of any objects.   
+![quad](https://github.com/user-attachments/assets/094e3818-9360-4a38-b8c2-0fa4ee583d4a)
 
-2. **Insert all 4 quadrants** into the alignment board.  
+3. **Insert all 4 quadrants** into the alignment board.  
     Use the **markings on the back** to ensure correct quadrant order and orientation.  
-3. **Place white pieces** on their starting squares.  
+![empty_board](https://github.com/user-attachments/assets/86adbba4-a2e0-4bf0-8d6b-df4d7a5105c0)
+
+4. **Place white pieces** on their starting squares.  
     Ensure the **white queen is placed on a white square**. 
 
  
-4. **Place black pieces** on the opposing side.  
+5. **Place black pieces** on the opposing side.  
     Ensure the **black queen is placed on a black square**.  
 
-5. Confirm that each piece sits **fully inside the printed indents**.  
+6. Confirm that each piece sits **fully inside the printed indents**.  
     This ensures consistent vision detection and reliable gripping.
 
 <br/>
