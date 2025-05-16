@@ -39,3 +39,70 @@ working then send this command to a terminal window and the code will progress.
 You will then need to manually enter the new piece position as entered by the ai in the CLI as camera is disabled.
 
 The program will then loop until game finished.
+
+## 🤖 Current Testing 🤖
+
+If you wish to test the current code for robot arm manipulation, see the following instructions:
+
+### Step 1: Setup robot workspace for physical testing
+- see lab instructor for help
+
+### Step 2: Build UR Workspace
+```bash
+# Build the workspace
+cd ~/ur_ws
+colcon build --symlink-install --packages-select rs2
+
+# Source the workspace
+source install/setup.bash
+```
+
+### Step 3: Start robot
+   ```sh
+   ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false
+   ```
+Common arguments:
+- `use_fake_hardware` (default: `false`): Use mock hardware interface for testing
+- `launch_rviz` (default: `true`): Launch RViz with the robot model
+- `tf_prefix` (default: `""`): Prefix for all TF frames
+
+Replace <robot_IP> with your robot's actual IP address.
+
+### Step 4: Launch MoveIt
+
+In a new terminal:
+
+```sh
+ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py ur_type:=ur3e onrobot_type:=rg2
+```
+
+### Step 5: Execute the run file
+
+In another terminal:
+
+```bash
+ros2 run rs2 robotControl
+```
+
+## 6. Simulation
+
+If you want to test without a real robot, you can use a fake hardware system:
+
+```bash
+# Install simulation packages above
+
+# build your workspace
+cd ~/ur_ws
+colcon build --symlink-install --packages-select rs2
+source install/setup.bash
+
+# Launch simulation
+   ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false use_fake_hardware:=true
+
+#Then launch MoveIt
+ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py ur_type:=ur3e onrobot_type:=rg2
+```
+
+
+
+
