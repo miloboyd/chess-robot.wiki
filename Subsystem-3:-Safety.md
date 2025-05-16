@@ -29,7 +29,7 @@ This subsystem integrates with:
 
 ### Hardware
 * Computer running on Linux
-* * UR3e + RG2 Gripper
+* UR3e + RG2 Gripper
 
 ### Software
 
@@ -39,15 +39,21 @@ This subsystem integrates with:
 | ROS2  | Humble  |
 
 ### C++ Libraries
-| Name |
-| rclcpp |
-| std_msgs |
-| std_srvs |
-| Qt5 |
+Name:
+* rclcpp 
+* std_msgs
+* std_srvs
+* Qt5 
 
 
 ## 📋 GUI Layout and Button Guide 📋 
 ![image](https://github.com/user-attachments/assets/9bc030d5-8210-4c61-9795-6746c24e7dbd)
+
+* **Dead Man's Switch** - Operated using the 'Spacebar' key on the keyboard. During the Robot's turn, this must be constantly held down to enable movement. If it is released, the robot will pause its movement until the DMS is held down once more.
+* **E-Stop** - Operated by clicking the GUI 'Emergency Stop' button. If this is pressed, the robot will immediately halt current and planned movement. The system will need to be reset in order to continue operation. As the name and effect suggest, this is an emergency-use only button.
+* **Turn** - Operated by clicking the GUI 'Turn' button. While this button is green and displays 'Human Turn', the robot is prevented from moving. The player concludes their turn by pressing this button, and gives robot permission to move and execute its turn. The robot will automatically switch the turn back to the player's once it has concluded its turn.
+* **Difficulty** - Operated by clicking and dragging the slider on the GUI. This slider is set to the desired difficulty level before the game is started. 
+* **Start** - Operated by pressing the GUI 'Start' Button. This publishes a start service call that enables the operations of the other subsystems
 
 
 <br/>
