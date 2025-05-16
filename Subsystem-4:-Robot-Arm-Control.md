@@ -37,7 +37,7 @@ This subsystem integrates with:
 | ROS2  | Humble  |
 
 - [Universal Robot ROS2 Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/tree/humble) - humble branch
-    - [GZ ROS2 Control](https://github.com/ros-controls/gz_ros2_control/tree/humble) - humble branch
+    - [GZ ROS2 Control](https://github.com/ros-controls/gz_ros2_control/tree/humble) - humble branch (optional if complications arise through UR Driver
 - [UR OnRobot ROS2 Driver](https://github.com/tonydle/UR_OnRobot_ROS2), which requires:
     - [OnRobot ROS2 Description](https://github.com/tonydle/OnRobot_ROS2_Description)
     - libnet1-dev (for Modbus TCP/Serial)
@@ -47,28 +47,29 @@ This subsystem integrates with:
 <br/>
 
 ## 👾 Installation 👾 
-To install the requirements for the AI subsystem please copy the following commands
-### Install Stockfish
-
-`sudo apt install stockfish`
-
-`pip install stockfish`
-
-<br/>
-
-## 📋 Configurable Parameters 📋 
-The Ai subsystem is making the **Skill Level** adjustable. The skill level can be adjusted via the GUI before the match begins and will impact the results calculated on a scale from 1-20 with the higher number relating to a more advanced move generated.
+To install the dependencies for the AI subsystem, please refer to links above.
 
 <br/>
 
 ## 💣 Troubleshooting 💣 
-Below are some issues that could occur and their solutions.
+Below are some common issues that arise and their solutions.
 
-| Problem  | Fix |
-| ------------- | ------------- |
-| Ai returns no move  | Check **FEN** string format  |
-| Move returned is invalid  | Validate inputted FEN matches actual board  |
-| No response from Ai  | Confirm Stockfish is installed  |
-| Ai not receiving FEN  | Check vision system is sending it a valid FEN string  |
+### Robot Not Connecting
+- Verify the robot IP address
+- Check if the robot is powered on and in Remote Control mode
+- Ping the robot: `ping 192.168.0.250` (example IP address)
+
+### Move Group Not Planning
+- Check if the robot is in an error state
+- Verify joint states are being published: `ros2 topic echo /joint_states`
+- Check for collisions in the planning scene
+
+### MoveIt not working 
+- Check that you have properly built the workspace and sourced after changes
+
+```bash
+colcon build --symlink-install --packages-select ~/path_to_workspace/..
+source install/setup.bash
+```
 
 
