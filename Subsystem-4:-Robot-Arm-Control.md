@@ -47,7 +47,22 @@ This subsystem integrates with:
 <br/>
 
 ## 👾 Installation 👾 
-To install the dependencies for the AI subsystem, please refer to links above.
+
+```bash
+# Create the workspace
+mkdir -p ~/ur_ws/src
+
+# Clone and install required packages
+cd ~/ur_ws/src
+git clone .... provided links above
+
+# Build the workspace
+cd ~/ur_ws
+colcon build --symlink-install --packages-select rs2
+
+# Source the workspace
+source install/setup.bash
+```
 
 <br/>
 
