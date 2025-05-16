@@ -1,8 +1,3 @@
-Thanks — here's the corrected and expanded installation guide in Markdown, now reflecting that you're using a UR3 with MoveIt, not a TurtleBot3.
-
-markdown
-Copy
-Edit
 # 🛠️ RS2 Installation Guide
 
 This guide explains how to install and run the RS2 ROS2-based chess-playing robot system with a UR3 arm, including dependencies, camera setup, and MoveIt integration.
