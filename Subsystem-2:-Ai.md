@@ -21,7 +21,7 @@ This subsystem integrates with:
 | ------------- | ------------- |  ------------- |
 | Input  | Vision Subsystem  | FEN string representing current boards   |
 | Process  | Stockfish  | Evaluate best move from input  |
-| Output  | Robot Arm  | Move in algebraic notation (eg e2e4)  |
+| Output  | Robot Arm  | Move in algebraic notation (eg e2e4 : the notation will also have either a 1 or a 0 at the end to identify it a piece needs to be removed from the board or not before the move is completed. So an example would be e2e40)  |
 
 <br/>
 
