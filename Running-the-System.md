@@ -46,10 +46,10 @@ The program will then loop until game finished.
 
 If you wish to test the current code for robot arm manipulation, see the following instructions:
 
-#### Step 1: Setup robot workspace for physical testing
+**Step 1: Setup robot workspace for physical testing**
 - see lab instructor for help
 
-### Step 2: Build UR Workspace
+**Step 2: Build UR Workspace**
 ```bash
 # Build the workspace
 cd ~/ur_ws
@@ -59,7 +59,7 @@ colcon build --symlink-install --packages-select rs2
 source install/setup.bash
 ```
 
-### Step 3: Start robot
+**Step 3: Start robot**
 ```sh
 ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false
 ```
@@ -75,7 +75,7 @@ Common arguments:
 
 Replace <robot_IP> with your robot's actual IP address.
 
-### Step 4: Launch MoveIt
+**Step 4: Launch MoveIt**
 
 In a new terminal:
 
@@ -83,7 +83,7 @@ In a new terminal:
 ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py ur_type:=ur3e onrobot_type:=rg2
 ```
 
-### Step 5: Execute the run file
+**Step 5: Execute the run file**
 
 In another terminal:
 
