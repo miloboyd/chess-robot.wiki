@@ -43,6 +43,8 @@ Follow these steps to assemble the board in a consistent and accurate layout:
  
 5. **Place black pieces** on the opposing side.  
     Ensure the **black queen is placed on a black square**.  
+<img src="https://github.com/user-attachments/assets/9129bb0d-11ff-43e8-9005-3e2431762cb7" width="500" height="500">
+
 
 6. Confirm that each piece sits **fully inside the printed indents**.  
     This ensures consistent vision detection and reliable gripping.
