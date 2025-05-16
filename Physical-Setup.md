@@ -29,9 +29,12 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 2. **Insert all 4 quadrants** into the alignment board.  
     Use the **markings on the back** to ensure correct quadrant order and orientation.  
 3. **Place white pieces** on their starting squares.  
-    Ensure the **white queen is placed on a white square**.  
+    Ensure the
+![board](https://github.com/user-attachments/assets/89b4fc6b-d2b2-423d-ac70-b2a609267e79)
+ **white queen is placed on a white square**.  
 4. **Place black pieces** on the opposing side.  
     Ensure the **black queen is placed on a black square**.  
+
 5. Confirm that each piece sits **fully inside the printed indents**.  
     This ensures consistent vision detection and reliable gripping.
 
