@@ -23,15 +23,15 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 
 1. **Place the alignment board** on the UR3e bench surface.  
     Corners must align with the bench edges to maintain coordinate origin consistency.  
+![Workbench](https://github.com/user-attachments/assets/e466f82f-9960-4c4a-9cb7-ef7e1ac70942)
 
-![Work Bench ](https://github.com/seanealey/rs2/issues/2#issue-3067836510)
 
 2. **Insert all 4 quadrants** into the alignment board.  
     Use the **markings on the back** to ensure correct quadrant order and orientation.  
 3. **Place white pieces** on their starting squares.  
-    Ensure the
-![board](https://github.com/user-attachments/assets/89b4fc6b-d2b2-423d-ac70-b2a609267e79)
- **white queen is placed on a white square**.  
+    Ensure the **white queen is placed on a white square**. 
+
+ 
 4. **Place black pieces** on the opposing side.  
     Ensure the **black queen is placed on a black square**.  
 
