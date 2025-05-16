@@ -42,7 +42,7 @@ The program will then loop until game finished.
 
 <br/>
 
-## 🤖 Current Testing 🤖
+## 🤖 Robot Arm Testing 🤖
 
 If you wish to test the current code for robot arm manipulation, see the following instructions:
 
