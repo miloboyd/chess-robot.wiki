@@ -59,6 +59,8 @@ Follow these steps to assemble the board in a consistent and accurate layout:
    - **Centered over the full 30 cm × 30 cm chessboard**
    - At a height of **40–50 cm**
    - As perpendicular as possible for minimal distortion  
+![front_with_cam](https://github.com/user-attachments/assets/f89718ed-d4f6-4805-a6b3-a4a9baf4392a)
+![top_with_cam](https://github.com/user-attachments/assets/187560c2-c844-4f13-8a27-a98db0cc7363)
 
 
 <br/>
