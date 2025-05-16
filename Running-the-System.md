@@ -60,9 +60,14 @@ source install/setup.bash
 ```
 
 ### Step 3: Start robot
-   ```sh
-   ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false
-   ```
+```sh
+ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false
+```
+if you wish to test on a simulated robot:
+```sh
+ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false use_fake_hardware:=true
+```
+
 Common arguments:
 - `use_fake_hardware` (default: `false`): Use mock hardware interface for testing
 - `launch_rviz` (default: `true`): Launch RViz with the robot model
@@ -84,25 +89,6 @@ In another terminal:
 
 ```bash
 ros2 run rs2 robotControl
-```
-
-## 6. Simulation
-
-If you want to test without a real robot, you can use a fake hardware system:
-
-```bash
-# Install simulation packages above
-
-# build your workspace
-cd ~/ur_ws
-colcon build --symlink-install --packages-select rs2
-source install/setup.bash
-
-# Launch simulation
-   ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false use_fake_hardware:=true
-
-#Then launch MoveIt
-ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py ur_type:=ur3e onrobot_type:=rg2
 ```
 
 
