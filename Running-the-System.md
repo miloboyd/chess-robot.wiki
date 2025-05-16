@@ -13,7 +13,7 @@ Each subsystem must be launched in order to enable full integration between **Vi
 
 ## 🧠 Current Testing 🧠
 
-How to run the GAME!!
+How to run the background chess game
 
 <br/>
 
@@ -38,7 +38,7 @@ working then send this command to a terminal window and the code will progress.
 
 You will then need to manually enter the new piece position as entered by the ai in the CLI as camera is disabled.
 
-The program will then loop until game finished.
+The program will then loop until game is finished.
 
 <br/>
 
@@ -90,6 +90,20 @@ In another terminal:
 ```bash
 ros2 run rs2 robotControl
 ```
+
+##Running the GUI
+
+Note: the GUI can be started by itself, however when running the whole project you should start the other subsystems as noted above as well as the GUI before operating the GUI.
+
+**Step 1: run console commands**
+
+'''bash
+ros2 run rs2 gui
+'''
+
+This will start up the gui. As soon as the gui is open, the topic and service publishers are ready to go. 
+
+
 
 
 
