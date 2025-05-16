@@ -91,15 +91,15 @@ In another terminal:
 ros2 run rs2 robotControl
 ```
 
-##Running the GUI
+## Running the GUI
 
 Note: the GUI can be started by itself, however when running the whole project you should start the other subsystems as noted above as well as the GUI before operating the GUI.
 
 **Step 1: run console commands**
 
-'''bash
+```bash
 ros2 run rs2 gui
-'''
+```
 
 This will start up the gui. As soon as the gui is open, the topic and service publishers are ready to go. 
 
