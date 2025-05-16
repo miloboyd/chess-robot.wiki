@@ -46,7 +46,7 @@ The program will then loop until game finished.
 
 If you wish to test the current code for robot arm manipulation, see the following instructions:
 
-### Step 1: Setup robot workspace for physical testing
+#### Step 1: Setup robot workspace for physical testing
 - see lab instructor for help
 
 ### Step 2: Build UR Workspace
