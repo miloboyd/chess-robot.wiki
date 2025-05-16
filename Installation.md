@@ -58,14 +58,6 @@ realsense-viewer
 ```bash
 ros2 launch realsense2_camera rs_launch.py
 ```
-4. Ensure USB access:
-
-```bash
-sudo usermod -aG dialout $USER
-sudo udevadm control --reload-rules && udevadm trigger
-```
-Then reboot or log out/in.
-
 🤖 UR3 + MoveIt Setup
 RS2 assumes a UR3 robotic arm controlled with MoveIt.
 
