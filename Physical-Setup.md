@@ -1,6 +1,4 @@
-🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
 # 🧱 Physical Setup Guide – Hardware Positioning
-🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
 
 <br/><br/>
 
@@ -64,6 +62,44 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 ![top_with_cam](https://github.com/user-attachments/assets/187560c2-c844-4f13-8a27-a98db0cc7363)
 
 
+<br/>
+
+## UR3e Setup
+1. Power on the UR3e at the power point and plug in the ethernet cable to the host computer.
+https://www.messenger.com/messenger_media/?attachment_id=672476765602999&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+2. Press the power button on the teach pendant and wait for the initialisation screen to appear (press the red button in the left corner if it doesn't). Then press the green 'ON' button.
+https://www.messenger.com/messenger_media/?attachment_id=1231584141835930&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+3. Wait for the 'Robot Active' step to become yellow. Then press the green 'START' button.
+https://www.messenger.com/messenger_media/?attachment_id=1658815094861867&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+4. Wait for the robot to start itself. Ensure that the 'Gripper' payload is selected. When all steps are green as in the image, press 'Exit' in the bottom left.
+https://www.messenger.com/messenger_media/?attachment_id=1071207018247647&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+5. Click 'Run' in the top left, then the blue 'Load Program' button.
+https://www.messenger.com/messenger_media/?attachment_id=1615630935799541&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+6. Click the 'ur_ros_driver.urp' file, and press 'Open' in the bottom right. Then press exit (if it doesn't automatically close).
+https://www.messenger.com/messenger_media/?attachment_id=602420896192744&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+7. Back on the home screen, press 'Local' in the top right, then from the drop-down list press 'Settings'.
+https://www.messenger.com/messenger_media/?attachment_id=1818555399041179&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+8. Record the IP address to use as the robot IP when connecting.
+https://www.messenger.com/messenger_media/?attachment_id=1267319688284557&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+9. Press 'Installation' in the top left. Press 'General', then press 'Tool I/O'. Match the settings to the screenshot:
+https://www.messenger.com/messenger_media/?attachment_id=2380053182367289&message_id=mid.%24cAABa9enN5ACdQ8svHmXEoW1an_VO&thread_id=100012236071936
+
+10. Press 'URCaps', then press 'OnRobot Setup'. Make sure 'No connection' is selected.
+https://www.messenger.com/messenger_media/?attachment_id=1194372438674949&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+11. If the robot is not homed, press 'Move' in the top left, then press 'Home' below the UR3e graphic. 
+https://www.messenger.com/messenger_media/?attachment_id=1488570789177449&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+
+12. Press and hold 'Move robot to: New position' until the robot has completed its movement. Then press 'Continue'.
+https://www.messenger.com/messenger_media/?attachment_id=1047623823999520&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
 <br/>
 
 
