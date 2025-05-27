@@ -66,40 +66,52 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 
 ## UR3e Setup
 1. Power on the UR3e at the power point and plug in the ethernet cable to the host computer.
-https://www.messenger.com/messenger_media/?attachment_id=672476765602999&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494858254_967800478601004_3037219354705822561_n](https://github.com/user-attachments/assets/bd3489ea-d232-436e-a7cf-17bd37fa59b6)
+
 
 2. Press the power button on the teach pendant and wait for the initialisation screen to appear (press the red button in the left corner if it doesn't). Then press the green 'ON' button.
-https://www.messenger.com/messenger_media/?attachment_id=1231584141835930&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494815040_1232781785254680_8185171720941731696_n](https://github.com/user-attachments/assets/40d1d744-b09b-4147-8fe3-4e751eab2eaa)
+
 
 3. Wait for the 'Robot Active' step to become yellow. Then press the green 'START' button.
-https://www.messenger.com/messenger_media/?attachment_id=1658815094861867&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494859496_1043247031240271_5721113924884884601_n](https://github.com/user-attachments/assets/bc77d038-c3de-4cb0-845b-c2bdf9ebdb7c)
+
 
 4. Wait for the robot to start itself. Ensure that the 'Gripper' payload is selected. When all steps are green as in the image, press 'Exit' in the bottom left.
-https://www.messenger.com/messenger_media/?attachment_id=1071207018247647&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494825016_1228320905496217_4623201436499589223_n](https://github.com/user-attachments/assets/2a5a0cdc-4213-4e14-bc85-550b9ef93379)
+
 
 5. Click 'Run' in the top left, then the blue 'Load Program' button.
-https://www.messenger.com/messenger_media/?attachment_id=1615630935799541&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494820659_23863413029962910_4990829525157329719_n](https://github.com/user-attachments/assets/d89f6c92-e1a4-4af3-aa1d-57aa962e74ee)
+
 
 6. Click the 'ur_ros_driver.urp' file, and press 'Open' in the bottom right. Then press exit (if it doesn't automatically close).
-https://www.messenger.com/messenger_media/?attachment_id=602420896192744&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494820625_693135656904239_8177170736794424199_n](https://github.com/user-attachments/assets/7dfc8ae3-fd8e-4c4b-a3d8-008ab7ed5622)
+
 
 7. Back on the home screen, press 'Local' in the top right, then from the drop-down list press 'Settings'.
-https://www.messenger.com/messenger_media/?attachment_id=1818555399041179&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494818624_1350466832696898_3356655694669456302_n](https://github.com/user-attachments/assets/7933941f-9be7-4162-a9e7-5101eb12efe0)
+
 
 8. Record the IP address to use as the robot IP when connecting.
-https://www.messenger.com/messenger_media/?attachment_id=1267319688284557&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494815845_1236402024734718_2451828492868940925_n](https://github.com/user-attachments/assets/fc0f731b-4823-4126-943c-43a54825cf17)
+
 
 9. Press 'Installation' in the top left. Press 'General', then press 'Tool I/O'. Match the settings to the screenshot:
-https://www.messenger.com/messenger_media/?attachment_id=2380053182367289&message_id=mid.%24cAABa9enN5ACdQ8svHmXEoW1an_VO&thread_id=100012236071936
+![494826921_1906289286880188_7283982557680278390_n](https://github.com/user-attachments/assets/e02abf57-39ac-4298-b93a-79059e7fb94a)
+
 
 10. Press 'URCaps', then press 'OnRobot Setup'. Make sure 'No connection' is selected.
-https://www.messenger.com/messenger_media/?attachment_id=1194372438674949&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494820663_1240968210993280_4375995880247341630_n](https://github.com/user-attachments/assets/e5a04ebc-5f50-48ac-a542-b5a82fe9cf70)
+
 
 11. If the robot is not homed, press 'Move' in the top left, then press 'Home' below the UR3e graphic. 
-https://www.messenger.com/messenger_media/?attachment_id=1488570789177449&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494813916_3808378336070668_8712362376722153495_n](https://github.com/user-attachments/assets/fa74e7d7-d1df-4da5-aa2c-9425369dbe17)
+
 
 12. Press and hold 'Move robot to: New position' until the robot has completed its movement. Then press 'Continue'.
-https://www.messenger.com/messenger_media/?attachment_id=1047623823999520&message_id=mid.%24cAABa9enN5ACdQ8shomXEoW1XxlRK&thread_id=100012236071936
+![494821913_2380053185700622_7825010742044542399_n](https://github.com/user-attachments/assets/94f68228-245e-404f-873b-f09ea76cdcef)
+
 <br/>
 
 
