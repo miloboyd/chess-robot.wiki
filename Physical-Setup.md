@@ -102,15 +102,17 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 
 
 10. Press 'URCaps', then press 'OnRobot Setup'. Make sure 'No connection' is selected.
-![494820663_1240968210993280_4375995880247341630_n](https://github.com/user-attachments/assets/e5a04ebc-5f50-48ac-a542-b5a82fe9cf70)
+![494821913_2380053185700622_7825010742044542399_n](https://github.com/user-attachments/assets/94f68228-245e-404f-873b-f09ea76cdcef)
+
 
 
 11. If the robot is not homed, press 'Move' in the top left, then press 'Home' below the UR3e graphic. 
-![494813916_3808378336070668_8712362376722153495_n](https://github.com/user-attachments/assets/fa74e7d7-d1df-4da5-aa2c-9425369dbe17)
+![494820663_1240968210993280_4375995880247341630_n](https://github.com/user-attachments/assets/e5a04ebc-5f50-48ac-a542-b5a82fe9cf70)
+
 
 
 12. Press and hold 'Move robot to: New position' until the robot has completed its movement. Then press 'Continue'.
-![494821913_2380053185700622_7825010742044542399_n](https://github.com/user-attachments/assets/94f68228-245e-404f-873b-f09ea76cdcef)
+![494813916_3808378336070668_8712362376722153495_n](https://github.com/user-attachments/assets/fa74e7d7-d1df-4da5-aa2c-9425369dbe17)
 
 <br/>
 
