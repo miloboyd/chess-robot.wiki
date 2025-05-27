@@ -1,23 +1,20 @@
-🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 
 # ▶️ Running the System – Shallow Orange ♟️  
-🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 
 
 <br/><br/>
 
-## 💡 Overview 💡  
+## Overview  
 
-This guide walks you through how to **run the Shallow Orange robotic chess system** after setup.  
-Each subsystem must be launched in order to enable full integration between **Vision**, **AI**, **Robot Arm**, and **Safety Control**.  
+This guide walks you through how to execute the system after setup.  
 
 <br/>
 
-## 🧠 Current Testing 🧠
+## Physical Setup
 
 How to run the background chess game
 
 <br/>
 
-Firstly enter the below snippet into a terminal:
+TO complete 
 
 `ros2 run rs2 chess_core.py`
 
