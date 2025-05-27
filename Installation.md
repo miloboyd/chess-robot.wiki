@@ -1,10 +1,10 @@
-# 🛠️ RS2 Installation Guide
+#  RS2 Installation Guide
 
 This guide explains how to install and run the RS2 ROS2-based chess-playing robot system with a UR3 arm, including dependencies, camera setup, and MoveIt integration.
 
 ---
 
-## 📥 Clone the Repository
+##  Clone the Repository
 
 Start by cloning the RS2 repository into your ROS2 workspace:
 
@@ -14,10 +14,10 @@ git clone https://github.com/seanealey/rs2.git
 
 ```
 
-✅ Make sure you are in the src folder of a valid ROS2 workspace.
+ Make sure you are in the src folder of a valid ROS2 workspace.
 
-📦 Dependencies
-🧰 ROS2 and System Packages
+ Dependencies
+ ROS2 and System Packages
 Install required ROS2 packages and system libraries:
 
 ```bash
@@ -33,14 +33,14 @@ sudo apt install -y \
   python3-tk
 ```
 
-🐍 Python Libraries
+ Python Libraries
 Install the required Python packages:
 
 ```bash
 pip install numpy opencv-python chess stockfish
 ```
 
-📷 RealSense Camera Setup
+ RealSense Camera Setup
 RS2 uses a RealSense D435 camera for board recognition.
 
 1. Install RealSense packages:
@@ -58,7 +58,7 @@ realsense-viewer
 ```bash
 ros2 launch realsense2_camera rs_launch.py
 ```
-🤖 UR3 + MoveIt Setup
+ UR3 + MoveIt Setup
 RS2 assumes a UR3 robotic arm controlled with MoveIt.
 
 1. Install UR and MoveIt dependencies:
@@ -93,7 +93,7 @@ ros2 launch ur_bringup ur_control.launch.py ur_type:=ur3 robot_ip:=<ROBOT_IP> la
 ```
 Replace <ROBOT_IP> with the actual IP address of the UR3 controller.
 
-⚙️ Build the Workspace
+ Build the Workspace
 After all dependencies are installed:
 
 ```bash
@@ -101,7 +101,7 @@ cd ~/ros2_ws
 colcon build
 source install/setup.bash
 ```
-🧠 Always source this file in a new terminal session:
+ Always source this file in a new terminal session:
 
 ```bash
 source ~/ros2_ws/install/setup.bash
