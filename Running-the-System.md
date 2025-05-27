@@ -45,7 +45,8 @@ Common arguments:
 
 Replace <robot_IP> with your robot's actual IP address.
 
-**Step 4: run the UR3e pendant ur_driver (as in the hardware setup instructions)
+**Step 4: run the UR3e pendant ur_driver**
+(as in the hardware setup instructions)
 
 **Step 5: Launch MoveIt**
 
