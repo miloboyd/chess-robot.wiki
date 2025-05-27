@@ -1,11 +1,11 @@
-🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥
-# AI Subsystem - 🐠 Stockfish Integration 🐠
-🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥
+
+# AI Subsystem -  Stockfish Integration 
+
 
 <br/><br/>
 
 
-## 💡 Overview 💡 
+##  Overview  
 **The** Ai subsystem interprets the current chessboard state using FEN strings and returns an optimal move using the Stockfish chess library. It serves as the core decision making unit of the robotic chess system.
 
 This subsystem integrates with:
@@ -15,7 +15,7 @@ This subsystem integrates with:
 
 <br/>
 
-## 🔩 Inputs & Outputs 🔩 
+##  Inputs & Outputs  
 
 | Type  | Source | Description |
 | ------------- | ------------- |  ------------- |
@@ -25,7 +25,7 @@ This subsystem integrates with:
 
 <br/>
 
-## 🚀 Dependencies 🚀 
+##  Dependencies  
 
 ### Hardware
 * No hardware specifically related to AI subsystem, however it interacts with:
@@ -43,7 +43,7 @@ This subsystem integrates with:
 
 <br/>
 
-## 👾 Installation 👾 
+##  Installation  
 To install the requirements for the AI subsystem please copy the following commands
 ### Install Stockfish
 
@@ -53,12 +53,12 @@ To install the requirements for the AI subsystem please copy the following comma
 
 <br/>
 
-## 📋 Configurable Parameters 📋 
+##  Configurable Parameters  
 The Ai subsystem is making the **Skill Level** adjustable. The skill level can be adjusted via the GUI before the match begins and will impact the results calculated on a scale from 1-20 with the higher number relating to a more advanced move generated.
 
 <br/>
 
-## 💣 Troubleshooting 💣 
+##  Troubleshooting  
 Below are some issues that could occur and their solutions.
 
 | Problem  | Fix |
