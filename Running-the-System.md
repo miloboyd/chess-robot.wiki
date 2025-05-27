@@ -14,7 +14,59 @@ In order to execute the program to play chess, you must have ensured that the wo
 
 <br/>
 
-TO complete 
+## Run the integrated System
+
+**Step 1: Setup robot workspace for physical testing**
+- see lab instructor for help
+
+**Step 2: Build UR Workspace**
+```bash
+# Build the workspace
+cd ~/{workspace}
+colcon build --symlink-install --packages-select rs2
+
+# Source the workspace
+source install/setup.bash
+```
+
+**Step 3: Start robot**
+```sh
+ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false
+```
+if you wish to test on a simulated robot:
+```sh
+ros2 launch ur_onrobot_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip> launch_rviz:=false use_fake_hardware:=true
+```
+
+Common arguments:
+- `use_fake_hardware` (default: `false`): Use mock hardware interface for testing
+- `launch_rviz` (default: `true`): Launch RViz with the robot model
+- `tf_prefix` (default: `""`): Prefix for all TF frames
+
+Replace <robot_IP> with your robot's actual IP address.
+
+**Step 4: run the UR3e pendant ur_driver (as in the hardware setup instructions)
+
+**Step 5: Launch MoveIt**
+
+In a new terminal:
+
+```sh
+ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py ur_type:=ur3e onrobot_type:=rg2
+```
+
+**Step 6: Execute the run file**
+
+In another terminal:
+
+```bash
+ros2 run rs2 chess_robot
+```
+
+
+<br/>
+
+## Individual module testing
 
 `ros2 run rs2 chess_core.py`
 
