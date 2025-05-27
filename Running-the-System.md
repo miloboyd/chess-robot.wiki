@@ -1,16 +1,16 @@
-# ▶️ Running the System – Shallow Orange ♟️  
+# Running the System – Shallow Orange 
 
 <br/><br/>
 
 ## Overview  
 
-This guide walks you through how to execute the system after setup.  
+This guide will walk you through how to execute the program.   
 
 <br/>
 
 ## Physical Setup
 
-How to run the background chess game
+In order to execute the program to play chess, you must have ensured that the workspace has been set up effectively. Please refer to the [Physical Setup](./Physical-Setup) instructions for more details on configuring the chess pieces, as well as configuring the ur3e robot and teach pendant.
 
 <br/>
 
