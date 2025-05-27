@@ -1,8 +1,8 @@
-# 🧱 Physical Setup Guide – Hardware Positioning
+#  Physical Setup Guide – Hardware Positioning
 
 <br/><br/>
 
-## 📦 Included Components 📦
+##  Included Components 
 
 The following physical components are used to assemble the play area and enable consistent chesspiece detection and movement:
 
@@ -16,7 +16,7 @@ The following physical components are used to assemble the play area and enable 
 
 <br/>
 
-## 🧭 Board Setup Instructions 🧭
+##  Board Setup Instructions 
 
 Follow these steps to assemble the board in a consistent and accurate layout:
 
@@ -50,7 +50,7 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 
 <br/>
 
-## 📸 Camera Setup 📸
+##  Camera Setup 
 
 1. Mount the **RealSense camera** on a tripod.  
 2. Position the camera to face **from behind the white player’s side**, slightly off-centre to align with the lens placement.  
@@ -117,7 +117,7 @@ Follow these steps to assemble the board in a consistent and accurate layout:
 <br/>
 
 
-## ✅ Setup Checklist ✅
+##  Setup Checklist 
 
 Use this list to verify correct setup before each run:
 
