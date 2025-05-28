@@ -144,7 +144,7 @@ ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py ur_type:=ur3e o
 In another terminal:
 
 ```bash
-ros2 run rs2 robotControl
+ros2 run rs2 chess_robot
 ```
 
 ## Running the GUI
@@ -154,7 +154,7 @@ Note: the GUI can be started by itself, however when running the whole project y
 **Step 1: run console commands**
 
 ```bash
-ros2 run rs2 gui
+ros2 run rs2 chess_robot
 ```
 
 This will start up the gui. As soon as the gui is open, the topic and service publishers are ready to go. 
