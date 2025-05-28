@@ -58,13 +58,19 @@ ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py ur_type:=ur3e o
 
 **Step 6: Execute the run file**
 
-In another terminal:
+In two separate terminals:
 
 ```bash
+ros2 run rs2 chess_core.py
 ros2 run rs2 chess_robot
 ```
+You should see a GUI pop up along with terminal commands expecting a start service signal. Click the start button in the bottom right corner to commence the program.   
+![gui](https://github.com/user-attachments/assets/5af89da6-c07f-4dc4-93e7-01a7b25fb1cc)
 
+A new pop up should appear, which is the interface to input chess movements. For the first time, simply click finish without inputting a movement. 
+![image](https://github.com/user-attachments/assets/3436a645-afd4-4d02-a6e3-0c385b263132)
 
+Back on the GUI interface, select human turn. The chess interface will reappear. input your chess movement. Green represents empty, and white and black the piece colours respectively. Once you select finish, the robot will take its turn, and you will input the move that the robot made. 
 <br/>
 
 ## Individual module testing
