@@ -70,7 +70,7 @@ You should see a GUI pop up along with terminal commands expecting a start servi
 A new pop up should appear, which is the interface to input chess movements. For the first time, simply click finish without inputting a movement. 
 ![image](https://github.com/user-attachments/assets/3436a645-afd4-4d02-a6e3-0c385b263132)
 
-Back on the GUI interface, select human turn. The chess interface will reappear. input your chess movement. Green represents empty, and white and black the piece colours respectively. Once you select finish, the robot will take its turn, and you will input the move that the robot made. 
+Back on the GUI interface, select human turn. The chess interface will reappear. input your chess movement. Green represents empty, and white and black the piece colours respectively. Once you select finish, the robot will take its turn, and you will input the move that the robot made. When you submit the robots turn, the chess piece window will reappear, requesting the players move. Then, the process will repeat. 
 <br/>
 
 ## Individual module testing
