@@ -14,6 +14,9 @@ In order to execute the program to play chess, you must have ensured that the wo
 
 <br/>
 
+## Run Camera node before anything
+`ros2 launch realsense2_camera rs_launch.py`
+
 ## Run the integrated System
 
 **Step 1: Setup robot workspace for physical testing**
